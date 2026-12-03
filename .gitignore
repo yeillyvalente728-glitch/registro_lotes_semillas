@@ -1,0 +1,12 @@
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Variables privadas
+.env
+
+# React
+frontend/node_modules/
+frontend/dist/
